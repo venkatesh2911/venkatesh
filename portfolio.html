@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>S. Venkatesh - Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: #ffffff;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #0077ff;
+        }
+        .hero {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 4rem 2rem;
+            background: linear-gradient(120deg, #0077ff, #00c6ff);
+            color: white;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+        }
+        .hero p {
+            margin-top: 0.5rem;
+            font-size: 1.2rem;
+        }
+        section {
+            padding: 4rem 2rem;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 2rem;
+            font-size: 2rem;
+            font-weight: 600;
+            color: #0077ff;
+        }
+        .skills, .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card img {
+            max-width: 100%;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+        }
+        .resume-btn {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.7rem 1.5rem;
+            background: #0077ff;
+            color: white;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+        .resume-btn:hover {
+            background: #005fcc;
+        }
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background: #333;
+            color: white;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h2>S. Venkatesh</h2>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Hi, I'm S. Venkatesh</h1>
+        <p>BCA Student & Aspiring Full Stack Developer</p>
+    </section>
+
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <p>I am a highly motivated BCA student with 1 year of hands-on experience in Python and HTML, and a passion for full stack development. I have worked on multiple projects including a Graph Generator, NL App, Learning Prompts platform, and an Investment Dashboard. I aim to contribute meaningfully to organizational success with my skills and dedication.</p>
+    </section>
+
+    <section id="skills">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills">
+            <div class="card">Python</div>
+            <div class="card">HTML & CSS</div>
+            <div class="card">JavaScript</div>
+            <div class="card">Java</div>
+            <div class="card">Full Stack Development</div>
+            <div class="card">Git & GitHub</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects">
+            <div class="card">
+                <img src="assets/nl-app.png" alt="NL App">
+                <h3>NL App</h3>
+                <p>An all-in-one educational app with quizzes, agriculture info, DSA learning, and more.</p>
+            </div>
+            <div class="card">
+                <img src="assets/learning-prompts.png" alt="Learning Prompts">
+                <h3>Learning Prompts</h3>
+                <p>AI-powered platform for evaluating and improving user prompts.</p>
+            </div>
+            <div class="card">
+                <img src="assets/investment-dashboard.png" alt="Investment Dashboard">
+                <h3>Investment Dashboard</h3>
+                <p>Tracks, analyzes, and visualizes investment performance for better decisions.</p>
+            </div>
+            <div class="card">
+                <img src="assets/graph-generator.png" alt="Graph Generator">
+                <h3>Graph Generator</h3>
+                <p>Generates bar charts, line graphs, and pie charts from user data.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Contact Me</h2>
+        <p>Email: <a href="mailto:venkateshbly2979@gmail.com">venkateshbly2979@gmail.com</a></p>
+        <p>Phone: 6360157259</p>
+        <a href="S_Venkatesh_Resume_Classic.pdf" class="resume-btn" download>Download Resume</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 S. Venkatesh | All Rights Reserved</p>
+    </footer>
+</body>
+</html>
